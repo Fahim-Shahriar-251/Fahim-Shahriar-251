@@ -54,6 +54,12 @@
 
 #### 🏋️ FITLOG — My First Next.js Project
 
+#### 📰 Bangla News 24 — A Modern News Platform
+
+A modern Bangla news platform built with **Next.js, TypeScript, Tailwind CSS, daisyUI, and HeroUI** while exploring dynamic routing, API integration, and modern web development. It features news browsing by category, detailed article pages, and user authentication using **Better Auth**.
+
+🔗 **Live Demo:** [Bangla News 24](https://bangla-news-24-phi-nine.vercel.app/)
+
 A modern workout library and planning application built with **Next.js, TypeScript, Tailwind CSS, and daisyUI**.
 
 🔗 **Live Demo:** [FITLOG](https://b14-a6-fit-log-tau.vercel.app/)
